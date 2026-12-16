@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+        padding: 20px;
+      }
+
+      /* Form table */
+      table {
+        width: 500px;
+        max-width: 100%;
+        table-layout: fixed;
+        border-collapse: separate;
+        border-spacing: 0 15px;
+        padding: 25px;
+        background-color: white;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+      }
+
+      /* Table columns */
+      td:first-child {
+        width: 35%;
+      }
+
+      td:last-child {
+        width: 65%;
+      }
+
+      /* Labels */
+      td label {
+        display: block;
+        width: 100%;
+        font-size: 15px;
+        font-weight: 600;
+        color: #334155;
+      }
+
+      /* Text inputs */
+      input[type="text"],
+      input[type="email"],
+      input[type="date"],
+      select,
+      textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        outline: none;
+        font-size: 14px;
+        background-color: #f8fafc;
+        transition: 0.3s;
+      }
+
+      /* Focus effect */
+      input:focus,
+      select:focus,
+      textarea:focus {
+        border-color: #2563eb;
+        background-color: white;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+      }
+
+      /* Radio and checkbox */
+      input[type="radio"],
+      input[type="checkbox"] {
+        accent-color: #2563eb;
+        cursor: pointer;
+        margin-right: 4px;
+      }
+
+      /* Textarea */
+      textarea {
+        resize: vertical;
+        min-height: 80px;
+      }
+
+      /* Buttons */
+      button {
+        width: 100%;
+        padding: 11px 15px;
+        border: none;
+        border-radius: 6px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button[type="submit"] {
+        background-color: #2563eb;
+        color: white;
+      }
+
+      button[type="submit"]:hover {
+        background-color: #1d4ed8;
+      }
+
+      button[type="reset"] {
+        background-color: #e2e8f0;
+        color: #334155;
+      }
+
+      button[type="reset"]:hover {
+        background-color: #cbd5e1;
+      }
+
+      /* Responsive design */
+      @media (max-width: 550px) {
+        body {
+          align-items: flex-start;
+        }
+
+        table {
+          padding: 15px;
+        }
+
+        td:first-child {
+          width: 35%;
+        }
+
+        td:last-child {
+          width: 65%;
+        }
+
+        td label {
+          font-size: 13px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <table>
+        <tr>
+          <td><label for="name">Full name :</label></td>
+          <td><input type="text" id="name" /></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email :</label></td>
+          <td><input type="email" id="email" /></td>
+        </tr>
+        <tr>
+          <td><label for="date">Date:</label></td>
+          <td><input type="date" id="date" /></td>
+        </tr>
+        <tr>
+          <td><label for="gender">Gender :</label></td>
+          <td>
+            <input type="radio" value="male" id="gender" name="gender" />Male
+            <input
+              type="radio"
+              value="female"
+              id="gender"
+              name="gender"
+              checked
+            />Female
+          </td>
+        </tr>
+        <tr>
+          <td><label for="hobby">Hobbies :</label></td>
+          <td>
+            <input
+              type="checkbox"
+              value="travelling"
+              id="hobby"
+              checked
+            />Travelling
+            <input type="checkbox" value="nocooking" id="hobby" />No cooking
+          </td>
+        </tr>
+        <tr>
+          <td><label for="city">City :</label></td>
+          <td>
+            <select>
+              <option selected disabled>Select city</option>
+              <option value="nadiad">nadiad</option>
+              <option value="baroda">baroda</option>
+              <option value="anand">anand</option>
+              <option value="rajkot">rajkot</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="comments">Comments:</label></td>
+          <td>
+            <textarea id="comments"></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <button type="submit">Submit</button>
+          </td>
+          <td>
+            <button type="reset">Reset</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
