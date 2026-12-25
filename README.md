@@ -157,3 +157,15 @@ Completed a Web Development Internship focused on building responsive and user-f
 <p align="center">
   💙 <b>Learning • Building • Improving • Creating</b>
 </p>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
+## Simulation
+|  |
+| ------- |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
+<!---LeetCode Topics End-->
