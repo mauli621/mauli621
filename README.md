@@ -172,6 +172,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/mauli621/mauli621/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/mauli621/mauli621/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/mauli621/mauli621/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/mauli621/mauli621/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/mauli621/mauli621/tree/master/2413-smallest-even-multiple) |
@@ -180,4 +181,8 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/mauli621/mauli621/tree/master/2413-smallest-even-multiple) |
+## Array
+|  |
+| ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/mauli621/mauli621/tree/master/1295-find-numbers-with-even-number-of-digits) |
 <!---LeetCode Topics End-->
