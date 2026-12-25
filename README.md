@@ -157,3 +157,23 @@ Completed a Web Development Internship focused on building responsive and user-f
 <p align="center">
   💙 <b>Learning • Building • Improving • Creating</b>
 </p>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/mauli621/mauli621/tree/master/0672-bulb-switcher-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/mauli621/mauli621/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/mauli621/mauli621/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/mauli621/mauli621/tree/master/0672-bulb-switcher-ii) |
+<!---LeetCode Topics End-->
