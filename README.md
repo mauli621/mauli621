@@ -164,6 +164,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/mauli621/mauli621/tree/master/0412-fizz-buzz) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Simulation
 |  |
@@ -171,6 +172,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [0412-fizz-buzz](https://github.com/mauli621/mauli621/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/mauli621/mauli621/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mauli621/mauli621/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/mauli621/mauli621/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Math
@@ -200,6 +202,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [1672-richest-customer-wealth](https://github.com/mauli621/mauli621/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/mauli621/mauli621/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mauli621/mauli621/tree/master/1929-concatenation-of-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Prefix Sum
 |  |
 | ------- |
