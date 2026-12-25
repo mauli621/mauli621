@@ -167,6 +167,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 ## Simulation
 |  |
 | ------- |
+| [1920-build-array-from-permutation](https://github.com/mauli621/mauli621/tree/master/1920-build-array-from-permutation) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/mauli621/mauli621/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Math
@@ -191,6 +192,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mauli621/mauli621/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/mauli621/mauli621/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/mauli621/mauli621/tree/master/1672-richest-customer-wealth) |
+| [1920-build-array-from-permutation](https://github.com/mauli621/mauli621/tree/master/1920-build-array-from-permutation) |
 ## Prefix Sum
 |  |
 | ------- |
