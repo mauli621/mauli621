@@ -163,10 +163,12 @@ Completed a Web Development Internship focused on building responsive and user-f
 ## String
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/mauli621/mauli621/tree/master/0412-fizz-buzz) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/mauli621/mauli621/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/mauli621/mauli621/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mauli621/mauli621/tree/master/1929-concatenation-of-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/mauli621/mauli621/tree/master/2180-count-integers-with-even-digit-sum) |
@@ -174,6 +176,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/mauli621/mauli621/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/mauli621/mauli621/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mauli621/mauli621/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mauli621/mauli621/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
