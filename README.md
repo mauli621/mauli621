@@ -168,4 +168,8 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
+## Math
+|  |
+| ------- |
+| [2235-add-two-integers](https://github.com/mauli621/mauli621/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->
