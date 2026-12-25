@@ -180,6 +180,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2413-smallest-even-multiple](https://github.com/mauli621/mauli621/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/mauli621/mauli621/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mauli621/mauli621/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2652-sum-multiples](https://github.com/mauli621/mauli621/tree/master/2652-sum-multiples) |
 ## Number Theory
 |  |
 | ------- |
