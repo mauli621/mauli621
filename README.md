@@ -205,6 +205,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [1920-build-array-from-permutation](https://github.com/mauli621/mauli621/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mauli621/mauli621/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/mauli621/mauli621/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -228,8 +229,13 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mauli621/mauli621/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/mauli621/mauli621/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mauli621/mauli621/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Binary Search
+|  |
+| ------- |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/mauli621/mauli621/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 <!---LeetCode Topics End-->
