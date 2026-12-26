@@ -208,6 +208,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/mauli621/mauli621/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mauli621/mauli621/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2540-minimum-common-value](https://github.com/mauli621/mauli621/tree/master/2540-minimum-common-value) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -221,6 +222,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mauli621/mauli621/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2540-minimum-common-value](https://github.com/mauli621/mauli621/tree/master/2540-minimum-common-value) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -240,4 +242,9 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/mauli621/mauli621/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2540-minimum-common-value](https://github.com/mauli621/mauli621/tree/master/2540-minimum-common-value) |
+## Two Pointers
+|  |
+| ------- |
+| [2540-minimum-common-value](https://github.com/mauli621/mauli621/tree/master/2540-minimum-common-value) |
 <!---LeetCode Topics End-->
