@@ -212,6 +212,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2540-minimum-common-value](https://github.com/mauli621/mauli621/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/mauli621/mauli621/tree/master/2553-separate-the-digits-in-an-array) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/mauli621/mauli621/tree/master/2656-maximum-sum-with-exactly-k-elements) |
+| [2706-buy-two-chocolates](https://github.com/mauli621/mauli621/tree/master/2706-buy-two-chocolates) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -231,6 +232,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mauli621/mauli621/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2706-buy-two-chocolates](https://github.com/mauli621/mauli621/tree/master/2706-buy-two-chocolates) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
@@ -254,4 +256,5 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/mauli621/mauli621/tree/master/2656-maximum-sum-with-exactly-k-elements) |
+| [2706-buy-two-chocolates](https://github.com/mauli621/mauli621/tree/master/2706-buy-two-chocolates) |
 <!---LeetCode Topics End-->
