@@ -190,6 +190,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2413-smallest-even-multiple](https://github.com/mauli621/mauli621/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/mauli621/mauli621/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mauli621/mauli621/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mauli621/mauli621/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/mauli621/mauli621/tree/master/2652-sum-multiples) |
 ## Number Theory
 |  |
@@ -206,6 +207,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [1929-concatenation-of-array](https://github.com/mauli621/mauli621/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/mauli621/mauli621/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mauli621/mauli621/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
