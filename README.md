@@ -175,6 +175,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/mauli621/mauli621/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2553-separate-the-digits-in-an-array](https://github.com/mauli621/mauli621/tree/master/2553-separate-the-digits-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
@@ -209,6 +210,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/mauli621/mauli621/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mauli621/mauli621/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2540-minimum-common-value](https://github.com/mauli621/mauli621/tree/master/2540-minimum-common-value) |
+| [2553-separate-the-digits-in-an-array](https://github.com/mauli621/mauli621/tree/master/2553-separate-the-digits-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
