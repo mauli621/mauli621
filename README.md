@@ -211,6 +211,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mauli621/mauli621/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2540-minimum-common-value](https://github.com/mauli621/mauli621/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/mauli621/mauli621/tree/master/2553-separate-the-digits-in-an-array) |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/mauli621/mauli621/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -249,4 +250,8 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [2540-minimum-common-value](https://github.com/mauli621/mauli621/tree/master/2540-minimum-common-value) |
+## Greedy
+|  |
+| ------- |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/mauli621/mauli621/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 <!---LeetCode Topics End-->
