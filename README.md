@@ -167,6 +167,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/mauli621/mauli621/tree/master/2710-remove-trailing-zeros-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/mauli621/mauli621/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -178,6 +179,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/mauli621/mauli621/tree/master/2553-separate-the-digits-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/mauli621/mauli621/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -194,6 +196,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mauli621/mauli621/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mauli621/mauli621/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/mauli621/mauli621/tree/master/2652-sum-multiples) |
+| [3894-traffic-signal-color](https://github.com/mauli621/mauli621/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
