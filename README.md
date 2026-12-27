@@ -198,6 +198,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mauli621/mauli621/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mauli621/mauli621/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/mauli621/mauli621/tree/master/2652-sum-multiples) |
+| [3024-type-of-triangle](https://github.com/mauli621/mauli621/tree/master/3024-type-of-triangle) |
 | [3894-traffic-signal-color](https://github.com/mauli621/mauli621/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
@@ -221,6 +222,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2706-buy-two-chocolates](https://github.com/mauli621/mauli621/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/mauli621/mauli621/tree/master/2733-neither-minimum-nor-maximum) |
 | [2942-find-words-containing-character](https://github.com/mauli621/mauli621/tree/master/2942-find-words-containing-character) |
+| [3024-type-of-triangle](https://github.com/mauli621/mauli621/tree/master/3024-type-of-triangle) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -242,6 +244,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mauli621/mauli621/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2706-buy-two-chocolates](https://github.com/mauli621/mauli621/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/mauli621/mauli621/tree/master/2733-neither-minimum-nor-maximum) |
+| [3024-type-of-triangle](https://github.com/mauli621/mauli621/tree/master/3024-type-of-triangle) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
@@ -266,4 +269,8 @@ Completed a Web Development Internship focused on building responsive and user-f
 | ------- |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/mauli621/mauli621/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2706-buy-two-chocolates](https://github.com/mauli621/mauli621/tree/master/2706-buy-two-chocolates) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/mauli621/mauli621/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
