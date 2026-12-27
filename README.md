@@ -168,6 +168,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/mauli621/mauli621/tree/master/2710-remove-trailing-zeros-from-a-string) |
+| [2942-find-words-containing-character](https://github.com/mauli621/mauli621/tree/master/2942-find-words-containing-character) |
 | [3894-traffic-signal-color](https://github.com/mauli621/mauli621/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -219,6 +220,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/mauli621/mauli621/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2706-buy-two-chocolates](https://github.com/mauli621/mauli621/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/mauli621/mauli621/tree/master/2733-neither-minimum-nor-maximum) |
+| [2942-find-words-containing-character](https://github.com/mauli621/mauli621/tree/master/2942-find-words-containing-character) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
