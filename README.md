@@ -164,6 +164,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/mauli621/mauli621/tree/master/0412-fizz-buzz) |
+| [0434-number-of-segments-in-a-string](https://github.com/mauli621/mauli621/tree/master/0434-number-of-segments-in-a-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mauli621/mauli621/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mauli621/mauli621/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/mauli621/mauli621/tree/master/2710-remove-trailing-zeros-from-a-string) |
