@@ -224,10 +224,12 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2942-find-words-containing-character](https://github.com/mauli621/mauli621/tree/master/2942-find-words-containing-character) |
 | [3024-type-of-triangle](https://github.com/mauli621/mauli621/tree/master/3024-type-of-triangle) |
 | [3842-toggle-light-bulbs](https://github.com/mauli621/mauli621/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mauli621/mauli621/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/mauli621/mauli621/tree/master/1480-running-sum-of-1d-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mauli621/mauli621/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
