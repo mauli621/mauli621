@@ -163,6 +163,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 ## Array
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mauli621/mauli621/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## String
 |  |
@@ -171,9 +172,23 @@ Completed a Web Development Internship focused on building responsive and user-f
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mauli621/mauli621/tree/master/1486-xor-operation-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mauli621/mauli621/tree/master/1486-xor-operation-in-an-array) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
