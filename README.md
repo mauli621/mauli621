@@ -168,4 +168,12 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mauli621/mauli621/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+## Math
+|  |
+| ------- |
+| [1486-xor-operation-in-an-array](https://github.com/mauli621/mauli621/tree/master/1486-xor-operation-in-an-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1486-xor-operation-in-an-array](https://github.com/mauli621/mauli621/tree/master/1486-xor-operation-in-an-array) |
 <!---LeetCode Topics End-->
