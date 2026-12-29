@@ -164,6 +164,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0136-single-number](https://github.com/mauli621/mauli621/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/mauli621/mauli621/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mauli621/mauli621/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## String
@@ -179,6 +180,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0136-single-number](https://github.com/mauli621/mauli621/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/mauli621/mauli621/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mauli621/mauli621/tree/master/1486-xor-operation-in-an-array) |
 ## Hash Table
