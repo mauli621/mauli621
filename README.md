@@ -208,4 +208,8 @@ Completed a Web Development Internship focused on building responsive and user-f
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mauli621/mauli621/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mauli621/mauli621/tree/master/2085-count-common-words-with-one-occurrence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/mauli621/mauli621/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
