@@ -173,17 +173,20 @@ Completed a Web Development Internship focused on building responsive and user-f
 ## String
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/mauli621/mauli621/tree/master/0067-add-binary) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mauli621/mauli621/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mauli621/mauli621/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mauli621/mauli621/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Math
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/mauli621/mauli621/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mauli621/mauli621/tree/master/1486-xor-operation-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/mauli621/mauli621/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/mauli621/mauli621/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/mauli621/mauli621/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/mauli621/mauli621/tree/master/0260-single-number-iii) |
@@ -212,4 +215,8 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/mauli621/mauli621/tree/master/1791-find-center-of-star-graph) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/mauli621/mauli621/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
