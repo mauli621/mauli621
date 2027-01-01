@@ -172,6 +172,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mauli621/mauli621/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/mauli621/mauli621/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/mauli621/mauli621/tree/master/3364-minimum-positive-sum-subarray) |
+| [3693-climbing-stairs-ii](https://github.com/mauli621/mauli621/tree/master/3693-climbing-stairs-ii) |
 | [3731-find-missing-elements](https://github.com/mauli621/mauli621/tree/master/3731-find-missing-elements) |
 ## String
 |  |
@@ -237,4 +238,8 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/mauli621/mauli621/tree/master/3364-minimum-positive-sum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3693-climbing-stairs-ii](https://github.com/mauli621/mauli621/tree/master/3693-climbing-stairs-ii) |
 <!---LeetCode Topics End-->
