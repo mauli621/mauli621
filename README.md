@@ -204,6 +204,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/mauli621/mauli621/tree/master/0278-first-bad-version) |
 ## Sorting
 |  |
 | ------- |
@@ -222,4 +223,8 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/mauli621/mauli621/tree/master/0067-add-binary) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mauli621/mauli621/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
