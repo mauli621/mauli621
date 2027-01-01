@@ -170,6 +170,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [2053-kth-distinct-string-in-an-array](https://github.com/mauli621/mauli621/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mauli621/mauli621/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mauli621/mauli621/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [3364-minimum-positive-sum-subarray](https://github.com/mauli621/mauli621/tree/master/3364-minimum-positive-sum-subarray) |
 | [3731-find-missing-elements](https://github.com/mauli621/mauli621/tree/master/3731-find-missing-elements) |
 ## String
 |  |
@@ -227,4 +228,12 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/mauli621/mauli621/tree/master/0278-first-bad-version) |
+## Sliding Window
+|  |
+| ------- |
+| [3364-minimum-positive-sum-subarray](https://github.com/mauli621/mauli621/tree/master/3364-minimum-positive-sum-subarray) |
+## Prefix Sum
+|  |
+| ------- |
+| [3364-minimum-positive-sum-subarray](https://github.com/mauli621/mauli621/tree/master/3364-minimum-positive-sum-subarray) |
 <!---LeetCode Topics End-->
