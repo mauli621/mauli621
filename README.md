@@ -189,6 +189,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mauli621/mauli621/tree/master/1486-xor-operation-in-an-array) |
 | [2769-find-the-maximum-achievable-number](https://github.com/mauli621/mauli621/tree/master/2769-find-the-maximum-achievable-number) |
+| [3099-harshad-number](https://github.com/mauli621/mauli621/tree/master/3099-harshad-number) |
 ## Bit Manipulation
 |  |
 | ------- |
