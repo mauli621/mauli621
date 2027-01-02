@@ -167,6 +167,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [0137-single-number-ii](https://github.com/mauli621/mauli621/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/mauli621/mauli621/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
+| [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/mauli621/mauli621/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mauli621/mauli621/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mauli621/mauli621/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mauli621/mauli621/tree/master/2114-maximum-number-of-words-found-in-sentences) |
