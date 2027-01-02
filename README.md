@@ -178,6 +178,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/mauli621/mauli621/tree/master/0067-add-binary) |
+| [1796-second-largest-digit-in-a-string](https://github.com/mauli621/mauli621/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mauli621/mauli621/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mauli621/mauli621/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mauli621/mauli621/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -200,6 +201,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/mauli621/mauli621/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mauli621/mauli621/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mauli621/mauli621/tree/master/2085-count-common-words-with-one-occurrence) |
 | [3731-find-missing-elements](https://github.com/mauli621/mauli621/tree/master/3731-find-missing-elements) |
