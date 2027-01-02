@@ -168,6 +168,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [0260-single-number-iii](https://github.com/mauli621/mauli621/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/mauli621/mauli621/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
+| [1512-number-of-good-pairs](https://github.com/mauli621/mauli621/tree/master/1512-number-of-good-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mauli621/mauli621/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mauli621/mauli621/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mauli621/mauli621/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -189,6 +190,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 | [0067-add-binary](https://github.com/mauli621/mauli621/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mauli621/mauli621/tree/master/1486-xor-operation-in-an-array) |
+| [1512-number-of-good-pairs](https://github.com/mauli621/mauli621/tree/master/1512-number-of-good-pairs) |
 | [2769-find-the-maximum-achievable-number](https://github.com/mauli621/mauli621/tree/master/2769-find-the-maximum-achievable-number) |
 | [3099-harshad-number](https://github.com/mauli621/mauli621/tree/master/3099-harshad-number) |
 ## Bit Manipulation
@@ -204,6 +206,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/mauli621/mauli621/tree/master/0268-missing-number) |
+| [1512-number-of-good-pairs](https://github.com/mauli621/mauli621/tree/master/1512-number-of-good-pairs) |
 | [1796-second-largest-digit-in-a-string](https://github.com/mauli621/mauli621/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mauli621/mauli621/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mauli621/mauli621/tree/master/2085-count-common-words-with-one-occurrence) |
@@ -221,6 +224,7 @@ Completed a Web Development Internship focused on building responsive and user-f
 ## Counting
 |  |
 | ------- |
+| [1512-number-of-good-pairs](https://github.com/mauli621/mauli621/tree/master/1512-number-of-good-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mauli621/mauli621/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/mauli621/mauli621/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Graph Theory
